@@ -32,15 +32,15 @@ All 11 runs were benchmarked using `time.perf_counter()` (wall-clock runtime) an
 
 **Why real-world speed overturned Big-O:** Vectorized C-level NumPy **Apriori** beat Python-tree **FP-Growth** by **5.5×–6.1×** across all tested `min_support` thresholds (`0.22`, `0.17`, `0.12`) because pre-filtering to 88 relatively dense HS-4 columns with `max_len = 3` limited prefix sharing. **UMAP** trailed **t-SNE** and **PCA** due to first-call **Numba JIT compilation** overhead.
 
-## Repository Structure
+```text
 ├── 01_ingest_and_eda.ipynb              # BACI filtering (i=586), audit, matrices & correlations
 ├── 02_basket_rules_fp_apriori.ipynb     # Apriori vs FP-Growth, COVID shift, 2024 cross-sell gaps
 ├── 03_clustering_pca_umap_tsne.ipynb    # PCA, t-SNE, UMAP, K-Means, Ward, DBSCAN, HDBSCAN
 ├── 04_benchmarks_and_report.ipynb       # Master benchmarks, migration, HDBSCAN noise & unit prices
 ├── src/
-│   └── utils.py                         # Shared profiling (time/RAM) & HS label mapping helpers                                         # Gitignored (download separately; see below)
+│   └── utils.py                         # Shared profiling (time/RAM) & HS label mapping helpers
+                            # Gitignored (download separately; see below)
 └── .gitignore
-
 
 ## How to Reproduce
 
