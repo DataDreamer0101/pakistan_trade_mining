@@ -1,0 +1,13 @@
+pandas
+numpy
+pyarrow
+scipy
+scikit-learn
+mlxtend
+hdbscan
+umap-learn
+matplotlib
+seaborn
+networkx
+jupyter
+ipykernel

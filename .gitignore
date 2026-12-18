@@ -1,0 +1,22 @@
+data/
+outputs/
+
+# Virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Large/generated outputs (uncomment if you don't want heavy files on GitHub)
+# outputs/
+# *.zip
+# *.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
